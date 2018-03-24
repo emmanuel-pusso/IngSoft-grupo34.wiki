@@ -1,4 +1,4 @@
-[FICHA DEL DOCUMENTO](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Ficha-del-documento)
+[**FICHA DEL DOCUMENTO**](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Ficha-del-documento)
 
 CONTENIDO
 
