@@ -7,7 +7,7 @@ CONTENIDO
    2. Alcance	
    3. Definiciones, acrónimos y abreviaturas	
    4. Referencias	
-   5. 5Resumen	
+   5. Resumen	
 2. **DESCRIPCIÓN GENERAL**	
    1. Perspectiva del producto	
    2. Funcionalidad del producto	
