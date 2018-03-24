@@ -22,5 +22,5 @@ CONTENIDO
       3. Interfaces de software	
       4. Interfaces de comunicación	
    3. Requisitos no funcionales	
-4. **APÉNDICES**	
+4. [**APÉNDICES**](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Ap%C3%A9ndices)
 
