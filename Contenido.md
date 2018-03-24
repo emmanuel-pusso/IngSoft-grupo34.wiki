@@ -1,3 +1,7 @@
+[FICHA DEL DOCUMENTO](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Ficha-del-documento)
+
+CONTENIDO
+
 1. **INTRODUCCIÓN**
    1. Propósito	
    2. Alcance	
