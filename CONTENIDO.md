@@ -1,0 +1,23 @@
+1. **INTRODUCCIÓN**
+   1. Propósito	
+   2. Alcance	
+   3. Definiciones, acrónimos y abreviaturas	
+   4. Referencias	
+   5. 5Resumen	
+2. **DESCRIPCIÓN GENERAL**	
+   1. Perspectiva del producto	
+   2. Funcionalidad del producto	
+   3. Características de los usuarios	
+   4. Restricciones	
+   5. Suposiciones y dependencias	
+   6. Evolución previsible del sistema	
+3. **REQUISITOS ESPECÍFICOS**	
+   1. Requisitos comunes de los interfaces	
+      1. Interfaces de usuario	
+      2. Interfaces de hardware	
+      3. Interfaces de software	
+      4. Interfaces de comunicación	
+
+   3. Requisitos no funcionales	
+4. **APÉNDICES**	
+
