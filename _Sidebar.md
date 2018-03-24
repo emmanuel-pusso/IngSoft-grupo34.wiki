@@ -1,5 +1,3 @@
-**Acerca del Proyecto**
-
 **Documentación**
 * Entrevistas
   * [Entrevista #1](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Entrevista-1)
