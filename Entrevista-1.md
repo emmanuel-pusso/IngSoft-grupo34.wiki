@@ -9,12 +9,12 @@
 ***
 **Lugar de la entrevista:** 
 
-**Fecha/Hora/Duración de la entrevista: **
+**Fecha/Hora/Duración de la entrevista:**
 
 ***
 **Entrevistado:** **Cargo:**
 
-**Objetivo a lograr: **
+**Objetivo a lograr:**
 
 ***
 **Cuerpo de la entrevista (preguntas con sus respuestas):**
