@@ -2,7 +2,7 @@
 
 CONTENIDO
 
-1. **INTRODUCCIÓN**
+1. [**INTRODUCCIÓN**](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Introducci%C3%B3n)
    1. Propósito	
    2. Alcance	
    3. Definiciones, acrónimos y abreviaturas	
