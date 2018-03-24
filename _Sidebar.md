@@ -1,5 +1,4 @@
 **PRIMER ENTREGA**
-**EDITADO CON EMMA.PUSO**
 * **Entrevistas**
   * [Entrevista #1](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Entrevista-1)
   * [Entrevista #2](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Entrevista-2)
