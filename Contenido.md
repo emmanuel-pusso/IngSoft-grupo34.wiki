@@ -21,7 +21,6 @@ CONTENIDO
       2. Interfaces de hardware	
       3. Interfaces de software	
       4. Interfaces de comunicación	
-
    3. Requisitos no funcionales	
 4. **APÉNDICES**	
 
