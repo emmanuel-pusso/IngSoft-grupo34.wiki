@@ -7,3 +7,4 @@
   * [Contenido](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Contenido)
     * [Introducción](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Introducci%C3%B3n)
     * [Descripción General](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Descripci%C3%B3n-General)
+    * [Requisitos Específicos](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Requisitos-Espec%C3%ADficos)
