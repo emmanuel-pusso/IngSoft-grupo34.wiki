@@ -15,7 +15,7 @@ CONTENIDO
    4. Restricciones	
    5. Suposiciones y dependencias	
    6. Evolución previsible del sistema	
-3. **REQUISITOS ESPECÍFICOS**	
+3. [**REQUISITOS ESPECÍFICOS**](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Requisitos-Espec%C3%ADficos)	
    1. Requisitos comunes de los interfaces	
       1. Interfaces de usuario	
       2. Interfaces de hardware	
