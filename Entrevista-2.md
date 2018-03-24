@@ -1,6 +1,6 @@
 **Preparada por:**
 
-**Fecha de preparación:** 16/03/2018
+**Fecha de preparación:** 23/03/2018
 
 **Fase en la que se encuentra el proyecto:** Elicitación de Requerimientos
 
@@ -33,4 +33,4 @@
 
 **Documentos que debe entregar el entrevistado:**
 
-**Próxima entrevista:** 23/03/2018
+**Próxima entrevista:** Sin Definir
