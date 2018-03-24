@@ -8,7 +8,7 @@ CONTENIDO
    3. Definiciones, acrónimos y abreviaturas	
    4. Referencias	
    5. Resumen	
-2. **DESCRIPCIÓN GENERAL**	
+2. [**DESCRIPCIÓN GENERAL**](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Descripci%C3%B3n-General)	
    1. Perspectiva del producto	
    2. Funcionalidad del producto	
    3. Características de los usuarios	
