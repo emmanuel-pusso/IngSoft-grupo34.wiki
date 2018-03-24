@@ -1,4 +1,6 @@
 Preparada por: ………………………………………………………………………………….
+
+***
 Fecha de preparación: --/--/--
 Fase en la que se encuentra el proyecto: ……………………………………………………
 Documentos a que se hacen referencias: …………………………………………………...
