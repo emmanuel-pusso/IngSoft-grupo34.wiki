@@ -1,1 +1,0 @@
-_Pueden contener todo tipo de información relevante para la SRS pero que, propiamente, no forme parte de la SRS._
