@@ -7,3 +7,7 @@
 
 # Entrega 2
 * [DER](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Entrega%202/DER%20Avent%C3%B3n.pdf)
+
+# Entrega 3
+  * [Riesgos](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Entrega%203/Entrega%203_%20Riesgos.pdf)
+  * [Planificación](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Entrega%203/IS2_PGP%20.pdf)
