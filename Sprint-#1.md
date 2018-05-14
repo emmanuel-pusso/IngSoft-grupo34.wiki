@@ -38,15 +38,17 @@ Surgieron problemas para crear el proyecto en Netbeans y subirlo a Github.
 
 Se consultó a Kristian respecto a como crear el proyecto en Netbeans y subirlo a Github.
 Se termino la configuracíon del proyecto, y se compartieron los documentos de configuración: 
-- Instalar y configurar XAMPP
-- Configuración de Github y Netbeans
+- [Instalar y configurar XAMPP](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Set%20Up/Instalar%20y%20configurar%20XAMPP.pdf)
+- [Configuración de Github y Netbeans](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Set%20Up/Configuraci%C3%B3n%20de%20Github%20y%20Netbeans.pdf)
 
+[Entrevista #1](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Entrega%201/Entrevista%201.pdf)
 Dificultades para avanzar con el desarrollo del proyecto (por disponibilidad de tiempo).
 
 ### 12 Mayo
 Matias y Gastón configuraron el proyecto. Todo el equipo ya está en condiciones de ejecutar el local el proyecto.
 Tratamos cuestiones generales del flujo de trabajo en GIT. Se respondieron dudas acerca de php y javascript.
 Emmanuel generó un documento con el flujo de trabajo en GIT, y un instructivo para configurar la clave SHH en Github.
+[Flujo en Git](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Set%20Up/Flujo%20en%20GIT.pdf)
 
 ### 13 Mayo
 Matías avanzó en el desarrollo de las HU: Iniciar Sesión y Cerrar Sesión.
