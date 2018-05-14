@@ -19,7 +19,7 @@ Buscamos información acerca de que entorno de desarrollo o IDE nos convenía us
 
 Matías se va a estar capacitando en html, css, javascript y php.
 Gastón va a estar creando algún formulario, y dando soporte a Matias.
-Emmanuel va a estar con la congiguración del proyecto:
+Emmanuel va a estar con la configuración del proyecto:
 - instalando el IDE de netbeans
 - configurando xampp
 - integrando con Github. 
