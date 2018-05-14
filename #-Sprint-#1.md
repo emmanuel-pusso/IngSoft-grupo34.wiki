@@ -41,4 +41,12 @@ Se termino la configuracíon del proyecto, y se compartieron los documentos de c
 
 Dificultades para avanzar con el desarrollo del proyecto.
 
+### 12 Mayo
+Matias y Gastón configuraron el proyecto. Todo el equipo ya está en condiciones de ejecutar el local el proyecto.
+Tratamos cuestiones generales del flujo de trabajo en GIT. Se respondieron dudas acerca de php y javascript.
+Emmanuel generó un documento con el flujo de trabajo en GIT, y un instructivo para configurar la clave SHH en Github.
+
+### 13 Mayo
+Matías avanzó en el desarrollo de las HU: Iniciar Sesión y Cerrar Sesión.
+
 
