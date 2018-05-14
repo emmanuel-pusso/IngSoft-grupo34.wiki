@@ -41,7 +41,6 @@ Se termino la configuracíon del proyecto, y se compartieron los documentos de c
 - [Instalar y configurar XAMPP](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Set%20Up/Instalar%20y%20configurar%20XAMPP.pdf)
 - [Configuración de Github y Netbeans](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Set%20Up/Configuraci%C3%B3n%20de%20Github%20y%20Netbeans.pdf)
 
-[Entrevista #1](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Entrega%201/Entrevista%201.pdf)
 Dificultades para avanzar con el desarrollo del proyecto (por disponibilidad de tiempo).
 
 ### 12 Mayo
