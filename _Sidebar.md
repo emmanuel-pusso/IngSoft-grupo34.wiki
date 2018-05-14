@@ -13,4 +13,4 @@
   * [Planificación](https://github.com/emmanuel-pusso/IngSoft-grupo34/blob/master/Entrega%203/IS2_PGP%20.pdf)
 
 **SPRINT 1**
-  *[Daily Meetings](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/%23-Sprint-%231)
+  * [Daily Meetings](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/%23-Sprint-%231)
