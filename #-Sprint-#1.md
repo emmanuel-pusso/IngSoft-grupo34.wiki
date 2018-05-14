@@ -30,7 +30,9 @@ Sin bloqueos.
 ### 8 Mayo
 
 Matias y Gastón continuan avanzando en la capacitación de html, css, javascript y php. 
-Emmanuel continua con la configuración del proyecto, y armado del documento. Surgieron problemas para crear el proyecto en Netbeans y subirlo a Github.
+Emmanuel continua con la configuración del proyecto, y armado del documento. 
+
+Surgieron problemas para crear el proyecto en Netbeans y subirlo a Github.
 
 ### 9 Mayo
 
@@ -39,7 +41,7 @@ Se termino la configuracíon del proyecto, y se compartieron los documentos de c
 - Instalar y configurar XAMPP
 - Configuración de Github y Netbeans
 
-Dificultades para avanzar con el desarrollo del proyecto.
+Dificultades para avanzar con el desarrollo del proyecto (por disponibilidad de tiempo).
 
 ### 12 Mayo
 Matias y Gastón configuraron el proyecto. Todo el equipo ya está en condiciones de ejecutar el local el proyecto.
@@ -49,4 +51,5 @@ Emmanuel generó un documento con el flujo de trabajo en GIT, y un instructivo p
 ### 13 Mayo
 Matías avanzó en el desarrollo de las HU: Iniciar Sesión y Cerrar Sesión.
 
+Dificultades para avanzar con el desarrollo del proyecto (por disponibilidad de tiempo).
 
