@@ -1,0 +1,44 @@
+# Sprint #1
+
+* **Duración**: 4 May - 31 May
+* **Scrum master**: Emmanuel Pussó
+
+## Fechas Importantes:
+* Planning: 4 Mayo
+* Demo: Semana 28 Mayo
+
+## Daily Meetings
+
+### 6 Mayo
+Definimos al scrum master del Sprint #1.
+Buscamos información acerca de que entorno de desarrollo o IDE nos convenía usar para el desarrollo del proyecto, y que tenga integración con un sistema de control de versiones. Validamos con Kristian las diferentes opciones, y optamos por:
+* IDE: Netbeans
+* Xampp: XAMPP Apache + MariaDB + PHP
+
+### 7 Mayo
+
+Matías se va a estar capacitando en html, css, javascript y php.
+Gastón va a estar creando algún formulario, y dando soporte a Matias.
+Emmanuel va a estar con la congiguración del proyecto:
+- instalando el IDE de netbeans
+- configurando xampp
+- integrando con Github. 
+- Generando un documento de configuración del proyecto.
+
+Sin bloqueos.
+
+### 8 Mayo
+
+Matias y Gastón continuan avanzando en la capacitación de html, css, javascript y php. 
+Emmanuel continua con la configuración del proyecto, y armado del documento. Surgieron problemas para crear el proyecto en Netbeans y subirlo a Github.
+
+### 9 Mayo
+
+Se consultó a Kristian respecto a como crear el proyecto en Netbeans y subirlo a Github.
+Se termino la configuracíon del proyecto, y se compartieron los documentos de configuración: 
+- Instalar y configurar XAMPP
+- Configuración de Github y Netbeans
+
+Dificultades para avanzar con el desarrollo del proyecto.
+
+
