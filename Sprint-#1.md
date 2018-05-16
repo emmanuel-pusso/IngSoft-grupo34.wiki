@@ -54,3 +54,8 @@ Matías avanzó en el desarrollo de las HU: Iniciar Sesión y Cerrar Sesión.
 
 Dificultades para avanzar con el desarrollo del proyecto (por disponibilidad de tiempo).
 
+### 14 Mayo
+Nos reunimos con Kristian, nos propuso usar un framework de PHP y nos recomendo usar Code Igniter.
+
+### 15 Mayo
+Avanzamos en leer acerca del patrón de diseño MVC (Modelo Vista Controlador) y el framework de Code Igniter.
