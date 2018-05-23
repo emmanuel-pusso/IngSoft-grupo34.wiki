@@ -59,3 +59,27 @@ Nos reunimos con Kristian, nos propuso usar un framework de PHP y nos recomendo 
 
 ### 15 Mayo
 Avanzamos en leer acerca del patrón de diseño MVC (Modelo Vista Controlador) y el framework de Code Igniter.
+### 17 Mayo
+Instalamos el Framework elegido.
+Continuamos con la lectura acerca de su implementación, para poder iniciar el desarrollo de las HU.
+
+### 18 Mayo
+Comenzamos con las HU Iniciar sesión y Registrar usuario implementando el Framework elegido y el patrón MVC.
+Tuvimos dificultades con las validaciones, algunos escenarios de error, y qué devolver o mostrar una vez hecha dichas validaciones.
+Trabajaremos sobre esas dificultades para cerrar las HU iniciadas.
+
+### 19 Mayo
+
+Nos dividimos las HU con las que habíamos iniciado, e incorporamos a la división de tareas las HU Crear viaje y Listar viajes. Realizamos videollamadas para poner en común los avances.
+Tuvimos dificultades con el manejo de la sesión, y cómo redirigir a otras páginas luego de realizadas las validaciones de los formularios.
+Investigaremos sobre el uso de librerías y helpers que proporciona CodeIgniter para resolver esas dificultades.
+
+### 21 Mayo
+Continuamos con las HU ya pautadas. Pudimos definir el uso de variables flashdata para la transmisión de resultados de validaciones. Resolvimos cómo retornar un formulario con los campos completados luego de realizada una validación con errores.
+Si bien pudimos establecer cómo realizar consultas a la base de datos, nos resta resolver cómo insertar datos a la base para realizar las HU que implican registro, carga y creación. 
+
+### 22 Mayo
+Finalizamos las HU Iniciar Sesión y Cerrar sesión. E incorporamos al desarrollo la HU Cargar auto.
+Logramos resolver cómo insertar datos en la base de datos para poder avanzar en Registrar usuario, Crear viaje y Cargar auto.
+Nos queda pendiente realizar validaciones por JavaScript para cerrar las HU Registrar usuario y Cargar auto.
+Investigaremos cómo presentar y paginar datos traidos de la base de datos para la HU Listar viajes y posteriores HU que tienen comportamientos similares. Tambien nos resta definir una interfaz gráfica unificada para las diferentes vistas que va a mostrar el sistema.
