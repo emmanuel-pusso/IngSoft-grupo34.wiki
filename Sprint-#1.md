@@ -64,13 +64,13 @@ Instalamos el Framework elegido.
 Continuamos con la lectura acerca de su implementación, para poder iniciar el desarrollo de las HU.
 
 ### 18 Mayo
-Comenzamos con las HU Iniciar sesión y Registrar usuario implementando el Framework elegido y el patrón MVC.
+Comenzamos con las HU Iniciar sesión y Registrar usuario, utilizando el Framework elegido y el patrón MVC.
 Tuvimos dificultades con las validaciones, algunos escenarios de error, y qué devolver o mostrar una vez hecha dichas validaciones.
 Trabajaremos sobre esas dificultades para cerrar las HU iniciadas.
 
 ### 19 Mayo
 
-Nos dividimos las HU con las que habíamos iniciado, e incorporamos a la división de tareas las HU Crear viaje y Listar viajes. Realizamos videollamadas para poner en común los avances.
+Nos dividimos las HU con las que habíamos iniciado, e incorporamos a la división de tareas las HU Crear viaje y Listar viajes. Realizamos videollamada para compartir el estado del avance de las tareas, y repasar los cambios antes de mergearlos al repo principal.
 Tuvimos dificultades con el manejo de la sesión, y cómo redirigir a otras páginas luego de realizadas las validaciones de los formularios.
 Investigaremos sobre el uso de librerías y helpers que proporciona CodeIgniter para resolver esas dificultades.
 
@@ -79,7 +79,8 @@ Continuamos con las HU ya pautadas. Pudimos definir el uso de variables flashdat
 Si bien pudimos establecer cómo realizar consultas a la base de datos, nos resta resolver cómo insertar datos a la base para realizar las HU que implican registro, carga y creación. 
 
 ### 22 Mayo
-Finalizamos las HU Iniciar Sesión y Cerrar sesión. E incorporamos al desarrollo la HU Cargar auto.
+Finalizamos las HU Iniciar Sesión y Cerrar sesión, e incorporamos al desarrollo la HU Cargar auto.
 Logramos resolver cómo insertar datos en la base de datos para poder avanzar en Registrar usuario, Crear viaje y Cargar auto.
 Nos queda pendiente realizar validaciones por JavaScript para cerrar las HU Registrar usuario y Cargar auto.
-Investigaremos cómo presentar y paginar datos traidos de la base de datos para la HU Listar viajes y posteriores HU que tienen comportamientos similares. Tambien nos resta definir una interfaz gráfica unificada para las diferentes vistas que va a mostrar el sistema.
+Investigamos cómo presentar y paginar datos traídos de la base de datos para la HU Listar viajes y posteriores HU que tienen comportamientos similares. Se logro generar una tabla sin estilos que pagina los resultados de los viajes, traídos desde la Base de Datos.
+También nos resta definir una interfaz gráfica unificada para las diferentes vistas que va a mostrar el sistema.
