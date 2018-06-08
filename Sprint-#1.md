@@ -84,3 +84,50 @@ Logramos resolver cómo insertar datos en la base de datos para poder avanzar en
 Nos queda pendiente realizar validaciones por JavaScript para cerrar las HU Registrar usuario y Cargar auto.
 Investigamos cómo presentar y paginar datos traídos de la base de datos para la HU Listar viajes y posteriores HU que tienen comportamientos similares. Se logro generar una tabla sin estilos que pagina los resultados de los viajes, traídos desde la Base de Datos.
 También nos resta definir una interfaz gráfica unificada para las diferentes vistas que va a mostrar el sistema.
+
+### 25 Mayo
+Consultas a kristian respecto al layout y bootstrap, para trabajar con el diseño de layouts y estilado.
+Se trabajo en el layout de la página, dividiendo en 4 secciones: header, footer, navbar, sidebar. A la derecha del sidebar, se carga la vista de cada página.
+
+### 28 Mayo
+Problemas de conflictos, que llevaron bastante tiempo.
+Se aplico estilos a la tabla de listados, se agregaron iconos para ver, editar y eliminar. El icono de ver activo siempre, el icono de eliminar y editar si el viaje pertenece al usuario logueado.
+
+### 29 Mayo
+Se discutió acerca de las calificacione pendientes, como afectan a la creación de un viaje. Se va a implementar para el Sprint #2.
+
+### 29 Mayo
+Validaciones javascript al crear viaje. Problema con el crear viajes múltiples.
+
+### 31 Mayo
+Se termino con el editar datos de perfil. Problemas con la sesión, se pierde luego de actualizar los datos de perfil (datos de sesión).
+
+### 2 Junio
+Se consulto a kristan respecto a la sesión que se pierde luego de actualizar los datos de perfil, no pudimos resolverlo, y resolvimos que luego de actualizar los datos se fuerce el cierre de sesión y que el usuario tenga que volver a loguearse.
+Se avanzo en el estilado de cada pagina y formulario del sitio.
+Se trabajo en el ver datos de viaje y ver datos un auto.
+Se termino el listar auto.
+Problemas con la validación de viaje que se superpone con otro. Sumado este problema, al ya mencionado anteriormente de crear viajes múltiples, se decidió pasar dicha HU para el Sprint #2.
+
+### 3 Junio
+Se unifico el código, y se resolvieron bugs minors.
+Se preparo la demo.
+
+### 4 Junio
+Demo Sprint #1.
+Se dieron por aprobadas las HU:
+- Registrarrse como usuario
+- Iniciar Sesión
+- Cerrar Sesión
+- Listar Viajes
+- Cargar Auto
+- Editar Datos del auto
+- Listar autos
+- Ver datos del viaje
+- Editar datos de perfil
+
+Quedaron incompletas y se pasan al Sprint #2 las HU:
+- Crear Viaje
+- Eliminar Auto
+
+
