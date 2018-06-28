@@ -26,7 +26,12 @@ Se pudo avanzar en las validaciones de las HU Crear viaje.
 ### 15 Junio
 Se habló con el cliente sobre algunos aspectos poco claros en la HU Eliminar tarjeta de crédito. Se definió para la próxima Demo restringir la eliminación de tarjeta en el escenario en que el usuario esté postulado como acompañante a un viaje.
 
-### 16 de Junio
+### 17 de Junio
+Se terminaron las validaciones se superposición de viajes en las HU Crear viaje. Resta desarrollar la creación de viajes múltiples.
+
+### 18 de Junio
 Se terminó de desarrollar Registrar tarjeta de crédito.
 El cliente comunicó algunas modificaciones sobre cómo mostrar la información de Fecha y Hora en los viajes. Se realizaron dichos cambios.
+
+
 
