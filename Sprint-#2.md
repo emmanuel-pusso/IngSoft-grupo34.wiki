@@ -19,8 +19,14 @@ Se habló con el cliente sobre algunos aspectos poco claros acerca de la posibil
 ### 13 Junio
 Se presentaron dificultados con la HU Crear viaje entorno a las validaciones de superposición de viajes. Se definió consultar con el ayudante de cátedra sobre este punto.
 
-### 15 Junio
+### 14 Junio
 Se comenzó a desarrollar las HU Registrar tarjeta de crédito y Postularse como acompañante.
 Se pudo avanzar en las validaciones de las HU Crear viaje.
 
-### 17 Junio
+### 15 Junio
+Se habló con el cliente sobre algunos aspectos poco claros en la HU Eliminar tarjeta de crédito. Se definió para la próxima Demo restringir la eliminación de tarjeta en el escenario en que el usuario esté postulado como acompañante a un viaje.
+
+### 16 de Junio
+Se terminó de desarrollar Registrar tarjeta de crédito.
+El cliente comunicó algunas modificaciones sobre cómo mostrar la información de Fecha y Hora en los viajes. Se realizaron dichos cambios.
+
