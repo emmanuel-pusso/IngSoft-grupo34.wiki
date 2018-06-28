@@ -10,7 +10,17 @@
 ## Daily Meetings
 
 ### 8 Junio
-Delimitamos las HU a desarrollar para la nueva iteración, y realizamos estimación de story pointns correspondientes.
+Definimos las HU a desarrollar para la nueva iteración, y realizamos estimación de story pointns correspondientes.
 
 ### 11 Junio
-El Scrum Team se reunió a estudiar las HU y los escenarios más complejos menos claro 
+El Scrum Team se reunió a estudiar las HU y los escenarios más complejos.
+Se habló con el cliente sobre algunos aspectos poco claros acerca de la posibilidad de crear viajes múltiples y se delimitó dicho escenario.
+
+### 13 Junio
+Se presentaron dificultados con la HU Crear viaje entorno a las validaciones de superposición de viajes. Se definió consultar con el ayudante de cátedra sobre este punto.
+
+### 15 Junio
+Se comenzó a desarrollar las HU Registrar tarjeta de crédito y Postularse como acompañante.
+Se pudo avanzar en las validaciones de las HU Crear viaje.
+
+### 17 Junio
