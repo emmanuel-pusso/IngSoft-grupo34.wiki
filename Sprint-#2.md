@@ -33,5 +33,8 @@ Se terminaron las validaciones se superposición de viajes en las HU Crear viaje
 Se terminó de desarrollar Registrar tarjeta de crédito.
 El cliente comunicó algunas modificaciones sobre cómo mostrar la información de Fecha y Hora en los viajes. Se realizaron dichos cambios.
 
+### 20
+Se terminó de desarrollar las HU Listar solicitudes recibidas en estado pendiente y Postularse como acompañante.
+
 
 
