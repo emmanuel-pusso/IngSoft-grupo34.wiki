@@ -50,4 +50,32 @@ Se cerró la HU Eliminar viaje. Se comenzó a desarrollar la HU Eliminar auto, y
 ### 27 de Junio
 Se cerraron las HU Eliminar auto y Eliminar postulación como acompañante. Se comenzaron a hacer las pruebas de todos los escenarios de las HU cerradas para presentar en la demo.
 
+### 29 de Junio
+
+Demo Sprint #2. Se dieron por aprobadas las HU:
+
+    Crear viaje
+    Registrar tarjeta de crédito.
+    Postularse como acompañante.
+    Listar solicitudes recibidas, en estado = pendiente
+    Rechazar acompañante
+    Listar solicitudes enviadas, en estado = pendiente
+    Listar solicitudes enviadas, en estado = aprobado
+    Eliminar postulación como acompañante
+    Eliminar viaje
+    Eliminar auto
+
+Se rechazó la HU:
+    Aceptar postulación como acompañante.
+    Observación: no se limitó la aceptación a la cantidad de plazas disponibles.
+
+
+
+Quedaron pendientes y se pasan al Sprint #3 las HU:
+
+    Modificar tarjeta de crédito 
+    Eliminar tarjeta de crédito
+    Editar datos de un viaje
+    Aceptar postulación como acompañante
+
 
