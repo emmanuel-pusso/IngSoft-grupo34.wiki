@@ -36,5 +36,18 @@ El cliente comunicó algunas modificaciones sobre cómo mostrar la información 
 ### 20 de Junio
 Se terminó de desarrollar las HU Listar solicitudes recibidas en estado pendiente y Postularse como acompañante.
 
+### 23 de Junio
+Se desarrollaron las HU relacionadas a listar postulaciones recibidas y enviadas. Se encontraron dificultades en la HU Rechazar acompañante en el caso de un pasajero previamente aceptado y las correspondientes penalizaciones.
+Se comenzó a desarrollar la HU Eliminar viaje.
+
+### 25 de Junio
+Se cerró la HU crear viaje con la creación de viajes múltiples incluida. Se cerró también Rechazar acompañante.
+Se presentaron dificultades en las validaciones de Eliminar viaje relacionado a la reactivación de postulaciones simultáneas en estado inactivo.
+
+### 26 de Junio
+Se cerró la HU Eliminar viaje. Se comenzó a desarrollar la HU Eliminar auto, y Eliminar postulación como acompañante. Se evaluaron las HU que quedan desarrollar para la demo 2 y se decidió postergar para la demo 3 las HU Eliminar y modificar tarjeta de crédito, y Editar datos de viaje.
+
+### 27 de Junio
+Se cerraron las HU Eliminar auto y Eliminar postulación como acompañante. Se comenzaron a hacer las pruebas de todos los escenarios de las HU cerradas para presentar en la demo.
 
 
