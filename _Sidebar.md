@@ -17,5 +17,6 @@
 
 **SPRINT 2**
   * [Daily Meetings](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Sprint-%232)
+
 **SPRINT 3**
-  * [Daily Meetings](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Sprint-%232)
+  * [Daily Meetings](https://github.com/emmanuel-pusso/IngSoft-grupo34/wiki/Sprint-3)
