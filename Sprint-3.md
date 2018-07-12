@@ -1,4 +1,4 @@
-# Sprint #2
+# Sprint #3
 
 * **Duración**: 01 Jul - 15 Jul
 * **Scrum master**: Gaston Cipolla
@@ -36,7 +36,7 @@ Se comenzo con la HU: Eliminar Perfil , Eliminar Tarjeta de Credito y Editar Tar
 Se desarrollo la HU: Ver Perfil, donde todos los usuarios pueden acceder para ver la calificacion que el mismo tiene como chofer y/o pasajero.
 Se cerraron las HU: Eliminar Perfil y Editar Tarjeta de Credito.
 
-### 11 de Junio
+### 11 de Julio
 Se cerro la HU: Eliminar Tarjeta de Credito. Se comenzaron a hacer las pruebas de todos los escenarios de las HU cerradas para presentar en la demo.
 
 
